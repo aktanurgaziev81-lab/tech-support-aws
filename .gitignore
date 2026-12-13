@@ -1,0 +1,10 @@
+# Служебные файлы
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Временные файлы
+*.tmp
+*.log
