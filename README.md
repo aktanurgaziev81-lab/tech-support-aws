@@ -40,21 +40,18 @@ tech-support-aws/
 Сайт не требует сборки и внешних библиотек: достаточно открыть `index.html`
 в браузере.
 
-## Публикация на GitHub без установки Git
+## Публикация
 
-1. Войдите в GitHub и нажмите **New repository**.
-2. Укажите имя `tech-support-aws`, выберите **Public**, нажмите **Create repository**.
-3. На странице пустого репозитория выберите **uploading an existing file**.
-4. Перетащите содержимое папки `tech-support-aws` (файлы и папки `css`, `js`,
-   `screenshots`, `student-info.txt`, `README.md`).
-5. В поле сообщения коммита напишите `Add tech support website` и нажмите
-   **Commit changes**.
-6. Скопируйте адрес репозитория из адресной строки — он нужен для отчёта.
-
-Ссылка на готовый репозиторий в отчёте:
+Проект опубликован на GitHub:
 
 ```
-https://github.com/ВАШ_ЛОГИН/tech-support-aws
+https://github.com/aktanurgaziev81-lab/tech-support-aws
+```
+
+Сайт открывается через GitHub Pages:
+
+```
+https://aktanurgaziev81-lab.github.io/tech-support-aws/
 ```
 
 ## Проверка
