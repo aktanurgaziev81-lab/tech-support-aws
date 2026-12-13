@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Служба технической поддержки</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap">
+    <h1>ИТ-помощь<span>.</span></h1>
+    <p>Что-то сломалось? Расскажите, и мы всё починим.</p>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <section class="card">
+    <h2>Создать заявку</h2>
+    <form id="ticketForm" novalidate>
+      <label>ФИО пользователя *
+        <input type="text" id="name" placeholder="Иванов Иван Иванович" maxlength="80">
+      </label>
+      <label>Кабинет *
+        <input type="text" id="room" placeholder="Например: 205" maxlength="10">
+      </label>
+      <label>Email *
+        <input type="email" id="email" placeholder="user@example.com" maxlength="80">
+      </label>
+      <div class="row">
+        <label>Категория проблемы *
+          <select id="category">
+            <option value="">Выберите категорию</option>
+            <option>Не включается компьютер</option>
+            <option>Проблема с Интернетом</option>
+            <option>Принтер</option>
+            <option>Медленная работа ПК</option>
+            <option>Программное обеспечение</option>
+            <option>Другое</option>
+          </select>
+        </label>
+        <label>Приоритет *
+          <select id="priority">
+            <option value="">Выберите приоритет</option>
+            <option>Низкий</option>
+            <option>Средний</option>
+            <option>Высокий</option>
+            <option>Критический</option>
+          </select>
+        </label>
+      </div>
+      <label>Описание проблемы *
+        <textarea id="text" rows="4" maxlength="500" placeholder="Подробно опишите проблему (минимум 10 символов)"></textarea>
+      </label>
+      <div id="msg" class="msg" role="alert"></div>
+      <button type="submit" class="btn">Создать заявку</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Зарегистрированные заявки</h2>
+    <div class="tools">
+      <input type="search" id="search" placeholder="Поиск по ФИО, категории, описанию…">
+      <button type="button" id="searchBtn" class="btn">Найти</button>
+      <select id="filter" aria-label="Фильтр по статусу">
+        <option value="all">Все</option>
+        <option value="new">Новые</option>
+        <option value="done">Выполненные</option>
+      </select>
+    </div>
+    <p id="count" class="count"></p>
+    <div id="list"></div>
+  </section>
+</main>
+
+<footer class="footer">ИТ-помощь · внутренний сервис заявок</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
