@@ -1,0 +1,5 @@
+AWS Laboratory Work
+Course: 3
+Topic: Cloud Services
+Service: Amazon S3
+Purpose: Learning cloud storage
